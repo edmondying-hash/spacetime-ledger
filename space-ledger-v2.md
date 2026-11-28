@@ -573,7 +573,7 @@ $\pi/2$ & 0 (doublers return) & -- & 1.000 \\
 \begin{figure}[tp]
 \centering
 \includegraphics[width=\linewidth]{dirac4.png}
-\caption{Four-component node. Left: lowest frequency per tick ($m = 0$; one unit per tick is $\hbar/\tau = (\sqrt{3}/c_0)\,E_P \approx 1.75\,E_P$ at $\varphi = 1.4$) along a path through the doubler points for single-step and alternating rules without a Wilson layer, a non-alternating rule with one, and the alternating rule with the mirrored Wilson layer at $\varphi = 0.8$ and $1.4$. The twelve edge labels with two components at $\pm\pi$ are zero-frequency labels of the cube, but on the one-orbit lattice they are $\Gamma$ itself, not doublers. Right: smallest doubler gap (global search, as in Table \ref{tab:dirac4}) and low-energy light speed versus the Wilson angle $\varphi$.}
+\caption{Four-component node. Left: lowest energy ($m = 0$) in units of $E_P$, each rule converted with its own tick $\tau = (c_0/\sqrt{3})\,t_P$ (one radian per tick is $(\sqrt{3}/c_0)\,E_P$, about $1.75\,E_P$ at $\varphi = 1.4$), along a path through the doubler points (wavevector in radians per $a/2$) for single-step and alternating rules without a Wilson layer, a non-alternating rule with one, and the alternating rule with the mirrored Wilson layer at $\varphi = 0.8$ and $1.4$. The twelve edge labels with two components at $\pm\pi$ are zero-frequency labels of the cube, but on the one-orbit lattice they are $\Gamma$ itself, not doublers. Right: smallest doubler gap in units of $E_P$ (global search, as in Table \ref{tab:dirac4}, with the tick at each $\varphi$) and low-energy light speed $c_0$ in units of $a/2$ per tick versus the Wilson angle $\varphi$.}
 \label{fig:dirac4}
 \end{figure}
 
@@ -925,8 +925,8 @@ This example applies the optical-metric picture above to the Sun, keeping the bo
 **Planck-unit bookkeeping.**
 
 - The key identity is $GM/(rc^2) = (M/m_P)(l_P/r)$: the weak-field potential in units of $c^2$ equals the mass in Planck masses times the inverse distance in Planck lengths.
-- For the Sun, $M_\odot \approx 9.14\times10^{37}\,m_P$ and $R_\odot \approx 4.30\times10^{43}\,l_P$. Its volume contains about $3.3\times10^{131}$ Planck-scale nodes.
-- The mean workload is therefore about $2.7\times10^{-94}\,m_P$ per node. Each node's share is extremely small, and the measurable effect arises only from the sum.
+- For the Sun, $M_\odot \approx 9.14\times10^{37}\,m_P$ and $R_\odot \approx 4.30\times10^{43}\,l_P$. Its volume is about $3.3\times10^{131}\,l_P^3$, which holds about $4.3\times10^{131}$ BCC nodes (node volume $4/(3\sqrt{3})\,l_P^3 \approx 0.770\,l_P^3$, with $l_P$ the corner hop).
+- The mean workload is therefore about $2.1\times10^{-94}\,m_P$ per node. Each node's share is extremely small, and the measurable effect arises only from the sum.
 
 **Simulation.**
 
@@ -1133,7 +1133,7 @@ Within this heuristic, a consequence that differs from GR and special relativity
 
 - *Maximum curvature.* With the cap, $K_{\max} = 48(4\pi/3)^2/l_P^4 \approx 842/l_P^4 \approx 1.2\times10^{142}\ \text{m}^{-4}$. It is the same for every mass, because the saturated density is always about the Planck density.
 - *Saturated radius.* $R_{\min} \approx 0.62\,l_P$ for one Planck mass, $\approx 222\,l_P$ ($3.6\times10^{-33}$ m) for 1 kg, $\approx 4.5\times10^{-23}$ m for the Sun, $\approx 9.7\times10^{-23}$ m for 10 solar masses and $\approx 7\times10^{-21}$ m for Sgr A*. All are far inside the corresponding horizons (3 km for the Sun, about $1.3\times10^{10}$ m for Sgr A*).
-- *GR is recovered where the load is small.* The fractional change in curvature is about twice the mean load per node. For the Sun as it is, the mean load is $\approx 3\times10^{-94}\,m_P$ per node, so the change is $\sim 10^{-93}$; the Sun-bending and Mercury worked examples of Sec. 6.12 are therefore unchanged.
+- *GR is recovered where the load is small.* The fractional change in curvature is about twice the mean load per node. For the Sun as it is, the mean load is $\approx 2\times10^{-94}\,m_P$ per BCC node ($\approx 3\times10^{-94}\,m_P$ per $l_P^3$, the count the cap rule above uses), so the change is $\sim 10^{-93}$; the Sun-bending and Mercury worked examples of Sec. 6.12 are therefore unchanged.
 - *Smallest black hole in this toy.* A horizon forms only if $R_{\min}$ lies inside $2GM/c^2$, which gives $M \gtrsim 0.17\,m_P \approx 4\times10^{-9}$ kg. Below this, the toy produces a saturated Planck-density object with no horizon. This sits at the same Planck-mass crossover noted in open problem 6.
 - *Finite interior.* For every black hole above that mass, the toy replaces the central singularity with a saturated core of radius $R_{\min}$ and finite curvature, as in the regular-core models listed in Sec. 6.17.
 
@@ -1264,7 +1264,7 @@ The constant energy density of Sec. 6.19 predicts $w = -1$ exactly at all times.
 
 Predictions that differ from standard physics, each with its test and current status:
 
-- **Direction-dependent quadratic dispersion.** For the wave rule and the layer-alternating Dirac rule, the speed of a massless excitation depends on direction at order $(E/E_P)^2/18$: fastest along axes, slowest along body diagonals; no linear term. The single-handed rule instead carries a linear term at $E_{\mathrm{QG},1} \approx 4.5\,E_P$ and is excluded by the GRB bounds (Sec. 6.15). *Test:* arrival-time anisotropy of high-energy photons from sources in different sky directions. *Status:* $\approx 4\times10^{-17}$ at the highest observed energies; far below current sensitivity.
+- **Direction-dependent quadratic dispersion.** For the wave rule the speed of a massless excitation depends on direction at order $(E/E_P)^2/18$, and for the layer-alternating Dirac rule at $\tfrac29(E/E_P)^2$ (both with $\ell_P$ the corner hop): fastest along axes, slowest along body diagonals; no linear term. The single-handed rule instead carries a linear term at $E_{\mathrm{QG},1} \approx 4.5\,E_P$ and is excluded by the GRB bounds (Sec. 6.15). *Test:* arrival-time anisotropy of high-energy photons from sources in different sky directions. *Status:* $\approx 4\times10^{-17}$ (wave rule) to $1.5\times10^{-16}$ (Dirac rule) at the highest observed energies; far below current sensitivity.
 - **Hard frequency ceiling.** No wave or particle exceeds $f_{\max}\approx 1/2\tau$ (Sec. 7.6), so there is no UV divergence. *Test:* none foreseeable; observed energies lie $\sim 8$ orders below it. *Status:* consistent.
 - **Exactly constant dark energy.** $w=-1$ at all times (constant energy density, Sec. 6.19). *Test:* BAO, supernova and CMB measurements of $w(z)$. *Status:* consistent with $\Lambda$CDM; a confirmed time variation (as hinted by DESI 2025) would rule it out. Distinguishes the model from dynamical dark-energy models, not from $\Lambda$CDM.
 - **Null holographic noise.** Rigid nodes and deterministic replotting predict no Hogan-type transverse position jitter (Sec. 6.4). *Test:* Holometer-class interferometry. *Status:* consistent with existing null results.
