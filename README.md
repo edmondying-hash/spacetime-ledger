@@ -6,7 +6,7 @@ Edmond Ying · October 2026 · working hypothesis
 This paper is a speculative, information-theoretic framework. Its hypothesis is that spacetime is a discrete, entangled network of Planck-scale nodes (a "Space-Ledger") that carries the quantum state. The framework is organized as a client–server picture. The observable world of matter, signals and detectors is the local client side, limited by the speed of light. Spacetime is the server side, which holds the global state, including entanglement and Bell correlations. Non-locality is not removed; it is located in the substrate, while the client side keeps no-signaling.
 
 **Read the paper**
-- [Whitepaper, v2 (PDF, 83 pages)](space-ledger-v2.pdf)
+- [Whitepaper, v2 (PDF, 86 pages)](space-ledger-v2.pdf)
 - [Markdown source](space-ledger-v2.md)
 
 `space-ledger-v2.md` is the source of record; `space-ledger-v2.pdf` is a build artifact and may lag the text.
@@ -17,7 +17,7 @@ This paper is a speculative, information-theoretic framework. Its hypothesis is 
 - [Long explainer (37:09)](video/space_ledger_long_v3.mp4) · [script](video/space_ledger_long_v3_script.pdf) · [subtitles](video/space_ledger_long_v3.srt)
 
 **Illustration**
-- [BCC lattice photon illustration (38 s)](video/bcc_photon_illustration.mp4): a 3D illustrative BCC lattice with light shown as phase on lattice links, a wave packet advancing one cell per tick, and gentle bending near a loaded region (bend exaggerated; real ~1.75 arcsec at the Sun's edge). Illustration of a proposed model.
+- [BCC lattice photon illustration (38 s)](video/bcc_photon_illustration.mp4): a 3D illustrative BCC lattice with light shown as phase on lattice links, a wave packet advancing at the realised light speed c (inside a direction-dependent hop limit of one node per tick; Sec. 6.1 of the paper), and gentle bending near a loaded region (bend exaggerated; real ~1.75 arcsec at the Sun's edge). Illustration of a proposed model.
 - Stills: [20 s](video/bcc_photon_stills/bcc_v6_20.png) · [26 s](video/bcc_photon_stills/bcc_v6_26.png) · [30 s](video/bcc_photon_stills/bcc_v6_30.png) · [34 s](video/bcc_photon_stills/bcc_v6_34.png) · [37 s](video/bcc_photon_stills/bcc_v6_37.png)
 - [Expansion between galaxies (32 s)](video/expansion_between_galaxies.mp4): new nodes appear only in the empty space between two bound galaxies, which stay the same size; the hop count between them grows (more nodes = more hops = more distance). Insertion is a server-side event; mechanism open. Illustration of a proposed model.
 - Stills: [2 s](video/expansion_stills/exp2_2.png) · [11 s](video/expansion_stills/exp2_11.png) · [20 s](video/expansion_stills/exp2_20.png) · [30 s](video/expansion_stills/exp2_30.png)
