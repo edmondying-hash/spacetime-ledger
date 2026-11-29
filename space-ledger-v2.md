@@ -512,7 +512,7 @@ Sequential in-place mixes & 1.000000 & 1.000000 & 37 \\
 *Limits.*
 
 - *Roundness holds only for features much larger than a node. A single-core point source keeps a lattice imprint (ratio 0.847 at every tick).*
-- *Our naive 2D massive walk was clearly anisotropic, so how mass couples isotropically remains open.*
+- *A naive 2D massive walk is clearly anisotropic. On the four-component rule below, mass couples isotropically through order $p^2$ (the rest energy, the kinetic mass and the limiting speed, hence the speed shift, are exactly the same in every direction), there is no odd, linear-in-energy term, and the first direction dependence is the lattice's cubic term in $k_x^4+k_y^4+k_z^4$, present with or without mass.*
 - *The 3D roundness is computed from D'Ariano and Perinotti's published dispersion relation, not simulated here.*
 - *Gravity is not derived from this picture.*
 - *These results are standard properties of local unitary rules, reproduced at small scale. The node-as-core reading is offered only as one candidate.*
@@ -1329,7 +1329,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
 
 1. Specify a concrete $T$ and $\hat{U}_{\text{net}}$ and show they reproduce relativistic quantum field theory in the continuum limit.
 2. Derive the spin-statistics connection and Pauli exclusion from the structure of the ledger network (Sec. 6.7), rather than importing them from standard quantum field theory. Half-integer spin already follows from the four-component rule; the exchange sign does not, because this rule, and any interaction that treats both particles the same way, leaves it to the client's preparation of the pair (Sec. 6.7). A derivation therefore needs something beyond the present rule.
-3. Candidate hardware (Sec. 6.2): fermion doubling is resolved in the four-component construction with a Wilson layer. Chirality is partly addressed by the internal component chain ($4N_s$ components per node; Sec. 6.2), which reinterprets Kaplan's fifth dimension as internal per-node states rather than an extra spatial dimension; still open: coupling chiral modes to the weak gauge field (chiral lattice gauge theory), whether the ratio $c_0 = c\,\tau/(a/2)$ (0.989, or 0.9855 with chirality) is fixed by the rule or by the free parameter $\varphi$, interactions, how shared records, single-writer by construction (Sec. 6.2), hold many-particle joint states, and whether the rule can carry the node workload needed for gravity, and how a grid of local cores realises the holistic read-out of a shared record (Sec. 5.2) without client-detectable signaling.
+3. Candidate hardware (Sec. 6.2): fermion doubling is resolved in the four-component construction with a Wilson layer. Chirality is partly addressed by the internal component chain ($4N_s$ components per node; Sec. 6.2), which reinterprets Kaplan's fifth dimension as internal per-node states rather than an extra spatial dimension; still open: coupling chiral modes to the weak gauge field (chiral lattice gauge theory), whether anything in the rule fixes the free angle $\varphi$, from which the ratio $c_0 = c\,\tau/(a/2)$ follows (0.989 from the closed form of Sec. 6.2, or 0.9855 with chirality), interactions, how shared records, single-writer by construction (Sec. 6.2), hold many-particle joint states, and whether the rule can carry the node workload needed for gravity, and how a grid of local cores realises the holistic read-out of a shared record (Sec. 5.2) without client-detectable signaling.
 
 **Gravity and general relativity.**
 
