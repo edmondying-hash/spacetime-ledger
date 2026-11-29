@@ -1,0 +1,1084 @@
+[
+  {
+    "title": "Introduction",
+    "scenes": [
+      {
+        "head": "The Quantized Space-Ledger",
+        "text": "This is a technical walkthrough of a white paper by Edmond Ying, titled The Quantized Space-Ledger: Locating Quantum Non-Locality in a Discrete Spacetime Substrate. This video follows the current, revised eighty-six page version of the paper. The paper is explicit that it is speculative. It offers a potential candidate hypothesis, not an established result, and this video keeps that framing throughout.",
+        "vis": "title",
+        "props": {
+          "sub": "A speculative client–server framework for quantum foundations"
+        },
+        "orig_c": 0,
+        "orig_s": 0,
+        "action": "TEXT"
+      },
+      {
+        "head": "How to watch this",
+        "text": "Because the audience here may be skeptical, we will separate two things carefully. Standard physics, meaning results that are measured or derived in mainstream theory, will be labeled as such. The ledger proposal, meaning the paper's own reinterpretation or hypothesis, will be labeled as a proposal. Where the paper says something is an open problem, we will say so too.",
+        "vis": "legend",
+        "props": {},
+        "orig_c": 0,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Roadmap",
+        "text": "We will cover twelve chapters: the client and server picture, now with a finiteness principle; the photoelectric effect; mass as frequency, with a candidate hardware picture; measurement as queries, with numerical tests of alternative read-out rules; entanglement as a shared record, with a toy Bell test; the information cap per node; the Higgs field versus the Higgs boson; a toy lattice study of the critical point; steps toward gravity, including light bending and Mercury; black holes without singularities; testable predictions; and the open problems.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "1 Client–server · no infinities",
+            "2 Photoelectric (background)",
+            "3 Mass as frequency · hardware toy",
+            "4 Measurement · read-out tests",
+            "5 Entanglement as a shared record",
+            "6 Information cap",
+            "7 Higgs field vs boson",
+            "8 Toy lattice · homing",
+            "9 Toward gravity · Mercury",
+            "10 Black holes · node saturation",
+            "11 Testable predictions",
+            "12 Open problems"
+          ],
+          "tag": "roadmap"
+        },
+        "orig_c": 0,
+        "orig_s": 2,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 0
+  },
+  {
+    "title": "Chapter 1 · The Client–Server Picture",
+    "scenes": [
+      {
+        "head": "Chapter 1",
+        "text": "Chapter one. The Client–Server Picture.",
+        "vis": "title",
+        "props": {
+          "sub": "Where the quantum state lives"
+        },
+        "orig_c": 1,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "The core hypothesis",
+        "text": "The paper's single organizing hypothesis is this: spacetime itself is a discrete, entangled network of quantized nodes, called the Space-Ledger, and that network carries the quantum state. In other words, the wavefunction is assigned to spacetime rather than to the particle. What we call a particle is the localized excitation that is rendered on the client side when the ledger is queried by a measurement-like interaction.",
+        "vis": "net",
+        "props": {
+          "label": "ledger nodes (proposal)"
+        },
+        "orig_c": 1,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Two layers",
+        "text": "The framework uses two layers. The server side is spacetime, the ledger. It holds the global quantum state, the phases, the entanglement, and the Bell correlations, and it operates below the Planck length: it has no position or size that a client can resolve, and distance is defined only between nodes. The client side is the observable universe: matter, signals, detectors, records, and observers. It is local. Nothing on the client side propagates faster than light, massive excitations move slower than light, and massless ones move at light speed. The paper stresses that this analogy is a guide to intuition, not a derivation.",
+        "vis": "cs",
+        "props": {},
+        "orig_c": 1,
+        "orig_s": 2,
+        "action": "TEXT"
+      },
+      {
+        "head": "Why discreteness",
+        "text": "Why assume discrete nodes at all? The paper gives two hints from standard physics. First, ultraviolet divergences in quantum field theory, which a physical minimum length would cut off naturally. Second, an operational limit: probing below roughly the Planck length would take so much energy in so small a region that it would form a black hole.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "ultraviolet divergences in QFT (a minimum length would cut them off)",
+            "$E_{\\mathrm{probe}} \\sim \\hbar c / \\Delta x$",
+            "$\\Delta x \\lesssim l_P \\;\\Rightarrow\\;$ black hole forms"
+          ],
+          "tag": "standard physics (two hints; Sec. 1.2)"
+        },
+        "orig_c": 1,
+        "orig_s": 3,
+        "action": "TEXT"
+      },
+      {
+        "head": "No infinities",
+        "text": "The revised paper adds a working principle, labeled a hypothesis: the finiteness principle. No physical quantity in the model becomes infinite. First, nodes have a fixed size of about one Planck length, so no physical distance is shorter. Second, each node carries a finite workload, capped, in the recommended form, by a frame-independent limiting curvature. So curvature, density, and collision energy per node all have maximum values. Candidate consequences: a finite core in place of the black-hole singularity, and a natural cutoff for ultraviolet divergences. The cap value is a placeholder, not derived, and a cutoff alone does not preserve Lorentz invariance.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$\\Delta x \\;\\geq\\; l_P$   (fixed node size)",
+            "$K \\lesssim 10^{3}/l_P^{4}$   (workload cap, toy, placeholder)",
+            "$\\sqrt{s} \\lesssim E_P$   per node"
+          ],
+          "tag": "proposal: finiteness principle (hypothesis)"
+        },
+        "orig_c": 1,
+        "orig_s": 4,
+        "action": "KEEP"
+      },
+      {
+        "head": "An organized grid",
+        "text": "Here the revised paper changes its emphasis. A regular grid picks out preferred directions and a rest frame. The paper now keeps an organized, body-centred-cubic grid, and argues that sums over link-only hop paths leave a direction dependence of the speed of light only at order E over the Planck energy, squared. On a simple cubic test grid, not the model's body-centred grid, the hop-path front becomes round: a diagonal to axis radius ratio of 0.997 at 120 ticks. The paper excludes a random, causal-set-like network, because it would break the fixed link spacing and the symmetry of the links.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig6.png",
+          "tag": "proposal: toy simulation (paper Fig. 6 · simple cubic illustration, not the BCC grid)"
+        },
+        "orig_c": 1,
+        "orig_s": 5,
+        "action": "TEXT"
+      },
+      {
+        "head": "The speed limit",
+        "text": "On the network, the ledger updates in discrete ticks of roughly the Planck time, on nodes spaced roughly the Planck length apart. Because the update couples only neighboring nodes per tick, nothing advances more than one node per tick. That hop limit depends on direction, and clients cannot see it. The light speed the update rule actually realises is c, inside that limit. It matches the Planck length over the Planck time because the Planck units are defined from c.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "hop limit: one node per tick",
+            "direction-dependent ($\\sim 1.01c$ axes, $\\sim 1.75c$ corners)",
+            "$c$ realised inside that limit",
+            "(matches $\\ell_{Pl}/t_{Pl}$ because the Planck units are defined from $c$)"
+          ],
+          "tag": "proposal (Sec. 6.1; hop limit from simulation)"
+        },
+        "orig_c": 1,
+        "orig_s": 6,
+        "action": "TEXT"
+      },
+      {
+        "head": "Locating non-locality",
+        "text": "Bell tests, which agree with quantum mechanics, show that any framework reproducing quantum predictions must be non-local in Bell's sense somewhere. The ledger does not eliminate that non-locality. It locates it: an entangled pair is one server-side state. Each client-side read looks locally random, so the no-signaling condition holds, and the correlation becomes visible only when records are compared over an ordinary channel limited by c. The paper notes a remaining tension: if the read-out is a physical update, it needs an ordering of spacelike-separated events that clients cannot observe. That is open. Chapter five returns to this with a toy test.",
+        "vis": "bell",
+        "props": {},
+        "orig_c": 1,
+        "orig_s": 7,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 1
+  },
+  {
+    "title": "Chapter 2 · Light in Quantized Packets",
+    "scenes": [
+      {
+        "head": "Chapter 2",
+        "text": "Chapter two. Light in Quantized Packets.",
+        "vis": "title",
+        "props": {
+          "sub": "Standard physics background"
+        },
+        "orig_c": 2,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "The photoelectric effect",
+        "text": "This chapter is standard physics background. When light strikes a metal, electrons can be ejected. The classic observation is that whether electrons come out depends on the light's frequency, not on its brightness. Below a threshold frequency, no electrons are emitted no matter how intense the light. Above it, electrons appear immediately, even at low intensity, and brighter light produces more electrons, not faster ones.",
+        "vis": "photo",
+        "props": {},
+        "orig_c": 2,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Ledger reading",
+        "text": "How does this connect to the ledger? In the paper, a particle is not an autonomous object sliding across a continuous plane; it is a localized excitation of the network. On that reading, a photon arriving at the metal is an excitation of the ledger that is registered, or rendered, as a single localized quantum when it interacts with an electron. To be clear, this is an interpretation of the same standard physics. It changes no prediction about the photoelectric effect.",
+        "vis": "net",
+        "props": {
+          "label": "excitation rendered as one localized quantum (interpretation)",
+          "pulse": true
+        },
+        "orig_c": 2,
+        "orig_s": 2,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 2
+  },
+  {
+    "title": "Chapter 3 · Mass as Frequency",
+    "scenes": [
+      {
+        "head": "Chapter 3",
+        "text": "Chapter three. Mass as Frequency.",
+        "vis": "title",
+        "props": {
+          "sub": "E = mc², E = hf, and the Compton frequency"
+        },
+        "orig_c": 3,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "Compton frequency",
+        "text": "Combine two standard relations. Rest energy is E equals m c squared, and quantum energy is E equals h f. Setting them equal gives each massive particle a characteristic frequency, the Compton frequency, f C equals m c squared over h. This is standard physics. The paper's step is to read rest mass, in ledger terms, as a characteristic frequency of an excitation pattern on the network.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$E = mc^2 \\quad\\;\\; E = h f$",
+            "$f_C = \\dfrac{m c^2}{h}$"
+          ],
+          "tag": "standard physics → ledger reading"
+        },
+        "orig_c": 3,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Mass as per-hop processing",
+        "text": "The paper also gives mass a role in propagation. In client-server language, mass is extra per-hop processing. At every tick, a massive excitation has some amplitude to flip its direction of travel, its chirality, instead of simply moving on. This follows Feynman's checkerboard model and the Dirac quantum walks and quantum cellular automata in the literature. A massless excitation travels at the realised light speed c, inside a direction-dependent hop limit of one node per tick. A massive one zigzags, so its average drift is slower. In the paper's four-component version, the mass mixing and the Wilson layer, which removes spurious lattice copies of the particle, draw on one fixed budget per cycle, so giving a walker mass leaves less of that budget for the Wilson layer.",
+        "vis": "zig",
+        "props": {},
+        "orig_c": 3,
+        "orig_s": 2,
+        "action": "TEXT"
+      },
+      {
+        "head": "The update rule",
+        "text": "In one spatial dimension, the excitation is a two-component amplitude, right-moving and left-moving. One tick mixes them with an angle theta, where sine theta equals m c squared tau over h-bar. The exact lattice dispersion relation is cosine omega tau equals cosine theta times cosine k a. In the continuum limit this becomes the Dirac equation, with E squared equals p squared c squared plus m squared c to the fourth, and the group velocity is c times the square root of one minus m c squared over E, squared.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$\\psi_R(x{+}a,t{+}\\tau)=\\cos\\theta\\,\\psi_R - i\\sin\\theta\\,\\psi_L$",
+            "$\\sin\\theta = mc^2\\tau/\\hbar \\qquad \\cos(\\omega\\tau)=\\cos\\theta\\,\\cos(ka)$",
+            "$v = \\partial E/\\partial p = c\\sqrt{1-(mc^2/E)^2}$"
+          ],
+          "tag": "known quantum-walk results, used by the proposal"
+        },
+        "orig_c": 3,
+        "orig_s": 3,
+        "action": "KEEP"
+      },
+      {
+        "head": "A candidate hardware picture",
+        "text": "The revised paper also offers one candidate hardware picture, explicitly not a claim about how the server is built. Each node is an identical core, fixed on a body-centred-cubic lattice with eight neighbours. At every tick, cores act at once on non-overlapping pairs in a checkerboard, or Margolus, pattern, so an amplitude moves at most one core per tick.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/sl_long_v3/figs/fig7.png",
+          "tag": "proposal: toy simulation (paper Fig. 7)"
+        },
+        "orig_c": 3,
+        "orig_s": 4,
+        "action": "TEXT"
+      },
+      {
+        "head": "Speed depends on mass relative to energy",
+        "text": "So speed depends on mass relative to energy, not on mass alone. The more of an excitation's energy is rest energy, the slower it runs. As energy greatly exceeds m c squared, speed approaches c, and when E equals m c squared, the excitation is at rest. Special relativity then emerges at low energies, but is not built in exactly: on the body-centred grid the leading departure is quadratic, of order E over the Planck energy, squared.",
+        "vis": "vcurve",
+        "props": {},
+        "orig_c": 3,
+        "orig_s": 5,
+        "action": "TEXT"
+      },
+      {
+        "head": "Three generations",
+        "text": "The paper then raises a speculative hypothesis. Matter fermions come in three generations that share charges and interactions and differ only in mass. The paper proposes that the generations may be three resonance modes, or harmonics, of one excitation pattern. For the charged leptons, the muon-to-electron mass ratio is about 206.77, and the tau-to-electron ratio about 3477.2, so their Compton frequencies stand in the same ratios. The empirical Koide relation is an example of a pattern such a model would need to reproduce. Neither the Standard Model nor the paper explains it.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$m_\\mu/m_e \\approx 206.77 \\qquad m_\\tau/m_e \\approx 3477.2$",
+            "$m_e+m_\\mu+m_\\tau = \\frac{2}{3}\\left(\\sqrt{m_e}+\\sqrt{m_\\mu}+\\sqrt{m_\\tau}\\right)^2$"
+          ],
+          "tag": "data: standard  ·  harmonics: hypothesis"
+        },
+        "orig_c": 3,
+        "orig_s": 6,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 3
+  },
+  {
+    "title": "Chapter 4 · Measurement as Queries",
+    "scenes": [
+      {
+        "head": "Chapter 4",
+        "text": "Chapter four. Measurement as Queries.",
+        "vis": "title",
+        "props": {
+          "sub": "Decoherence plus a rendering postulate"
+        },
+        "orig_c": 4,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "Which-way anchor",
+        "text": "Start with the double slit. A which-way detector at one slit couples detector states to the paths. Because the detector states are orthogonal, the cross term at the screen vanishes, and the fringes disappear. This is standard quantum mechanics written in node language.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$|\\Psi\\rangle = \\alpha|V_1\\rangle|0\\rangle_{det} + \\beta|V_2\\rangle|1\\rangle_{det}$",
+            "$\\langle 0|1\\rangle_{det} = 0 \\;\\Rightarrow\\;$ no cross term, no fringes"
+          ],
+          "tag": "standard physics"
+        },
+        "orig_c": 4,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Step 1: decoherence",
+        "text": "The paper splits collapse into two steps, and is explicit about which is explained and which is postulated. Step one is decoherence. The detector quickly entangles with many environment nodes, and the reduced state becomes effectively diagonal. In ledger language, the phase correlation is not destroyed. It is spread into a huge number of environment nodes, where no local client can practically gather it back. This is standard decoherence theory, restated.",
+        "vis": "decoh",
+        "props": {},
+        "orig_c": 4,
+        "orig_s": 2,
+        "action": "KEEP"
+      },
+      {
+        "head": "Step 2: read-out",
+        "text": "Step two is the read-out, and it is a postulate. Decoherence explains why alternatives stop interfering, but not why one definite outcome occurs. The read-out postulate states that when a client creates an irreversible, decohered record, it performs one read. First, sample: draw one outcome k with weight equal to the squared magnitude of c k. Second, lock: the client keeps k in its own record, so later reads by that client, or by any client correlated with it, return the same value. Third, continue: later reads are conditioned on k. The lock is client-side bookkeeping, not a change to the server's update rule. The paper stresses that this is a postulate, not a derivation, and calls deriving it the main open problem, S1. In the toy tests the read is by energy share, and with that read assumed the squared-amplitude odds follow by construction. What remains postulated is the read rule itself.",
+        "vis": "render",
+        "props": {},
+        "orig_c": 4,
+        "orig_s": 3,
+        "action": "TEXT"
+      },
+      {
+        "head": "Main open problem",
+        "text": "Still open: why the ledger's amplitudes behave as complex arrows with unitary updates, and how the server stores entangled states.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Born rule: a postulate, not a derivation (open problem S1)",
+            "Toy tests: energy-share read assumed; squared-amplitude odds follow by construction",
+            "Still open: why amplitudes behave as complex arrows with unitary updates",
+            "Still open: how the server stores entangled states"
+          ],
+          "tag": "open problem"
+        },
+        "orig_c": 4,
+        "orig_s": 4,
+        "action": "TEXT"
+      },
+      {
+        "head": "Testing alternative read-outs",
+        "text": "The paper also tests alternative read-outs against three checks: Sorkin's three-slit parameter, merging detectors, and signalling through an entangled pair. The power, softmax and exponential rules each fail at least one check, and only the squared amplitude passes all three. This assumes an additive read-out, which a concrete ledger model would still have to justify.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/sl_long_v3/figs/fig1.png",
+          "tag": "proposal: numerical check (paper Fig. 1, Sec. 3.3)"
+        },
+        "orig_c": 4,
+        "orig_s": 5,
+        "action": "TEXT"
+      },
+      {
+        "head": "No conscious observer needed",
+        "text": "In this model, measurement does not require a conscious observer. Any physical interaction whose cascade of effects records information about a state in its environment acts as a query to the server, and yields a definite client-side outcome. Stated more carefully, client-observable events correspond to measurement outcomes of server-side quantum evolution. This is the ledger reading of decoherence and of Zurek's quantum Darwinism.",
+        "vis": "net",
+        "props": {
+          "label": "interactions act as queries (ledger reading)",
+          "pulse": true
+        },
+        "orig_c": 4,
+        "orig_s": 6,
+        "action": "KEEP"
+      },
+      {
+        "head": "Caveat",
+        "text": "The caveat matters. Decoherence accounts for the suppression of observable superpositions, but it does not by itself select a single outcome. The paper takes a stance here: one global ledger that always evolves unitarily, with definite outcomes only in client records. That puts the model closest to a hidden-ledger reading, Bohm-like or relational, and not Copenhagen or many-worlds. The price is a preferred ordering of spacelike reads, which no client can observe.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Decoherence suppresses superpositions, but does not select an outcome",
+            "One global ledger, always unitary; outcomes only in client records",
+            "Closest to a hidden-ledger reading (Bohm-like or relational), not Copenhagen or many-worlds",
+            "Price: a preferred ordering of spacelike reads, unobservable to clients"
+          ],
+          "tag": "caveat"
+        },
+        "orig_c": 4,
+        "orig_s": 8,
+        "action": "TEXT"
+      },
+      {
+        "head": "Query-rate limits",
+        "text": "The paper also lists limits on how often a state can be queried. Signals and records travel no faster than light. The Margolus-Levitin bound allows at most two E over pi h-bar orthogonal states per second. And, as a model assumption with no direct experimental support, each node performs at most one update per tick.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Signals and records: no faster than c",
+            "Margolus–Levitin: ≤ 2E/(πħ) orthogonal states / s",
+            "Model assumption: at most one update per tick per node"
+          ],
+          "tag": "standard physics + one proposal (last item)"
+        },
+        "orig_c": 4,
+        "orig_s": 9,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 4
+  },
+  {
+    "title": "Chapter 5 · Entanglement as a Shared Record",
+    "scenes": [
+      {
+        "head": "Chapter 5",
+        "text": "Chapter five. Entanglement as a Shared Record.",
+        "vis": "title",
+        "props": {
+          "sub": "A toy-tested hypothesis (Sec. 5.5)"
+        },
+        "orig_c": 5,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "The pointer interface",
+        "text": "Section 5.5 writes the server-side picture as a minimal interface. A call, entangle, opens one shared record; each daughter packet carries only a pointer to it, plus its conserved share of energy and momentum. Relays forward the packets as ordinary link phase. Entanglement is made only by an explicit call to entangle, never by the update rule. A call, read, runs on the server: it computes the odds and returns plus or minus one, and the client locks that value in its own record. No outcome is stored in advance; a pre-stored value would be a local hidden variable, capping S at two.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$a = \\mathrm{entangle}(x_1,\\,x_2)$",
+            "$\\mathrm{read}(a,\\,i,\\,\\mathrm{basis},\\,\\mathrm{setting}) \\;\\to\\; \\pm 1$",
+            "local hidden variables:  $|S| \\leq 2$"
+          ],
+          "tag": "proposal: shared record (hypothesis)"
+        },
+        "orig_c": 5,
+        "orig_s": 1,
+        "action": "TEXT"
+      },
+      {
+        "head": "Toy Bell test",
+        "text": "With standard CHSH angles, the shared record gives S equals 2.822 plus or minus 0.007, against the quantum maximum of two root two, about 2.828. With eighty percent detector efficiency and one percent dark counts, it gives 2.800 plus or minus 0.009. A control that gives each daughter its own copied record gives 0.01 plus or minus 0.01. Each side alone is fifty-fifty, and the near side's statistics do not shift with the far side's setting. The record is non-local, but no message travels faster than c.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/sl_long_v3/figs/fig4.png",
+          "tag": "proposal: toy simulation (paper Fig. 4)"
+        },
+        "orig_c": 5,
+        "orig_s": 2,
+        "action": "KEEP"
+      },
+      {
+        "head": "Caveat",
+        "text": "The caveat is central. In this toy the read inserts the cosine-squared odds by hand, so it checks that the interface is consistent and does not derive the Born rule. A second test on the four-component node reproduces the same odds with no cosine-squared coded, but only with the energy-share read assumed, so the agreement holds by construction. Deriving that read is open problem S1.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "This toy: cosine-squared odds inserted by hand (interface check, not a derivation)",
+            "Four-component test: same odds with no cosine-squared coded, energy-share read assumed",
+            "Agreement holds by construction; deriving that read is open problem S1"
+          ],
+          "tag": "caveat"
+        },
+        "orig_c": 5,
+        "orig_s": 3,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 5
+  },
+  {
+    "title": "Chapter 6 · Entangled Space & the Information Cap",
+    "scenes": [
+      {
+        "head": "Chapter 6",
+        "text": "Chapter six. Entangled Space and the Information Cap.",
+        "vis": "title",
+        "props": {
+          "sub": "A potential candidate constraint, not a result"
+        },
+        "orig_c": 6,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "The network as a tensor",
+        "text": "Formally, the paper models spacetime as a graph whose vertices are nodes and whose edges are entanglement bonds. Each node carries a finite-dimensional Hilbert space, and the state of a region is a network tensor, in the spirit of matrix product states or MERA. The mathematics is standard quantum mechanics in node language; the novel content is the interpretation and the discreteness hypothesis.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$G=(V,E)$,  each node $v_i$ carries $\\mathcal{H}_i$",
+            "$|\\Psi_{space}\\rangle = \\sum T_{j_1\\ldots j_n}\\,|j_1\\rangle\\otimes\\cdots\\otimes|j_n\\rangle$"
+          ],
+          "tag": "standard formalism, ledger interpretation"
+        },
+        "orig_c": 6,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "The information cap",
+        "text": "Now the information cap. The paper no longer treats the Bekenstein-Hawking black-hole bound as a target. It records two finite-capacity statements instead, both offered as candidate constraints and not as derived results. First, a finite processing rate: the Margolus-Levitin theorem limits how fast a system of a given energy can change state, so each node has a finite clock rate set by its load. Second, a toy on the eight-cable body-centred grid: the classical information a region shares with the rest of the grid follows the number of cables crossing its boundary, not its volume.",
+        "vis": "card",
+        "props": {
+          "tag": "proposal (candidate constraints, not derived)",
+          "card": [
+            "Finite processing rate (Margolus–Levitin):",
+            "each node's clock rate is limited by its load.",
+            "On the eight-cable grid, shared information follows",
+            "the cables crossing a region's boundary, not its volume."
+          ],
+          "card_foot": "Sec. 6.5  ·  candidate constraints, not derived"
+        },
+        "orig_c": 6,
+        "orig_s": 2,
+        "action": "TEXT"
+      },
+      {
+        "head": "Cable count versus volume",
+        "text": "A straight-line fit against cable count has R squared of 0.999, against 0.93 for node count, at one bit per tick per cable. The caveats: this is classical mutual information, the signal-to-noise choice of one is a choice, the grids are small, and the nonlinear case is unconfirmed. Cell geometry also changes how many cables cross a surface, so a figure from one lattice does not transfer unchanged to another.",
+        "vis": "cables",
+        "props": {
+          "tag": "proposal: toy, schematic (Sec. 6.5)"
+        },
+        "orig_c": 6,
+        "orig_s": 3,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 6
+  },
+  {
+    "title": "Chapter 7 · Higgs Field vs Higgs Boson",
+    "scenes": [
+      {
+        "head": "Chapter 7",
+        "text": "Chapter seven. Higgs Field versus Higgs Boson.",
+        "vis": "title",
+        "props": {
+          "sub": "Exploratory, first-pass estimates"
+        },
+        "orig_c": 7,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "Field and boson",
+        "text": "In ledger language, the Higgs vacuum value, v, about 246 GeV, is a property of the network's ground state, held server-side at every node. The Higgs boson, observed at the LHC in 2012 and now measured at about 125.2 GeV, is a client-side excitation of that state: a ripple on the ground state. The measured values are standard physics; the server and client assignment is the proposal.",
+        "vis": "pot",
+        "props": {},
+        "orig_c": 7,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Stiffness of the ground state",
+        "text": "At tree level, the Higgs mass equals the square root of two lambda, times v. That gives lambda of about 0.13, and a ratio m H over v of about 0.51. The paper reads this ratio as a measure of how stiff the ground state is against small displacements.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$m_H = \\sqrt{2\\lambda}\\,v$",
+            "$v\\approx 246$ GeV,  $M_H \\approx 125.2$ GeV",
+            "$\\lambda \\approx 0.13, \\quad m_H/v \\approx 0.51$"
+          ],
+          "tag": "standard physics"
+        },
+        "orig_c": 7,
+        "orig_s": 2,
+        "action": "KEEP"
+      },
+      {
+        "head": "The hierarchy problem",
+        "text": "The hierarchy problem: radiative corrections to the Higgs mass parameter grow with the square of the cutoff, while the Higgs mass over the Planck mass is around ten to the minus seventeen. A discrete network supplies a physical cutoff, so corrections are finite. But the paper is clear that this is shared by any lattice regularization and does not remove the fine-tuning. The model offers no explanation of this hierarchy, or of the weakness of gravity, at present.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$\\delta m^2 \\propto \\Lambda^2$",
+            "$m_H/M_{Pl} \\sim 10^{-17}$",
+            "$(m_p/M_{Pl})^2 \\sim 6\\times10^{-39}$  vs  $\\alpha \\approx 1/137$"
+          ],
+          "tag": "open problem"
+        },
+        "orig_c": 7,
+        "orig_s": 3,
+        "action": "KEEP"
+      },
+      {
+        "head": "The paper's rerun",
+        "text": "The paper reports an independent rerun using two-loop Standard Model running with published matching conditions. Imposing lambda at the Planck mass equals zero gives a Higgs mass of about 128.8 GeV, against the measured 125.2, agreement within about three percent.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$\\lambda(M_{Pl}) = 0 \\;\\Rightarrow\\; M_H \\approx 128.8$ GeV  (measured 125.2)",
+            "exact match needs $M_t \\approx 171$ GeV  (measured 172.6)",
+            "$\\lambda_{min} \\approx -0.011$  at $10^{17}$–$10^{19}$ GeV"
+          ],
+          "tag": "paper's first-pass rerun"
+        },
+        "orig_c": 7,
+        "orig_s": 5,
+        "action": "TEXT"
+      },
+      {
+        "head": "What this does and does not claim",
+        "text": "In ledger terms, this is a candidate statement that the network's ground state sits near a critical point. It is not yet a derivation. And the paper notes that the near-zero lambda at the Planck scale is the strongest part of this discussion, but it was established in the earlier literature, not by the ledger model.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Candidate: ground state near a critical point",
+            "Not a derivation",
+            "λ(M_Pl) ≈ 0 comes from earlier literature, not the ledger"
+          ],
+          "tag": "caveat"
+        },
+        "orig_c": 7,
+        "orig_s": 6,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 7
+  },
+  {
+    "title": "Chapter 8 · A Toy Lattice",
+    "scenes": [
+      {
+        "head": "Chapter 8",
+        "text": "Chapter eight. A Toy Lattice.",
+        "vis": "title",
+        "props": {
+          "sub": "Exploratory Monte Carlo study"
+        },
+        "orig_c": 8,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "The toy model",
+        "text": "To see what near-criticality means on a discrete substrate, the paper studies a four-dimensional hypercubic lattice at Planck spacing, with eight nearest neighbours per node and one complex doublet per node. The doublet has four real components, the same content as the Higgs doublet, and matching a qubit's two complex amplitudes. The action has a hopping parameter kappa and a lattice self-coupling lambda L.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$S=\\sum_x[-2\\kappa\\sum_{\\mu=1}^{4}\\phi_x\\cdot\\phi_{x+\\hat\\mu}+\\phi_x^2+\\lambda_L(\\phi_x^2-1)^2]$",
+            "4D hypercubic, 8 neighbours, one doublet per node"
+          ],
+          "tag": "toy model"
+        },
+        "orig_c": 8,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Free critical point",
+        "text": "In the free theory, the critical point is exactly kappa c equals one eighth, the inverse of the number of neighbours. This mean-field figure from the study shows m H over v versus kappa for several couplings, with kappa c equals one eighth marked, the value 0.49 marked, and the target ratio of 0.51.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/network-toy/mH_over_v_vs_kappa.png",
+          "tag": "study figure: mean field"
+        },
+        "orig_c": 8,
+        "orig_s": 2,
+        "action": "KEEP"
+      },
+      {
+        "head": "Monte Carlo shifts",
+        "text": "Monte Carlo runs on lattices of size eight, twelve and sixteen locate the critical point from Binder-cumulant crossings. Self-interaction shifts it upward: kappa c of 0.1259 plus or minus 0.0005 for lambda L of 0.001; 0.1288 plus or minus 0.0009 for 0.01; and 0.1442 plus or minus 0.0014 for 0.05. In this figure from the paper, the Binder curves cross above one eighth. Mean-field theory places the critical point below one eighth for these couplings, and misses this shift.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig15_binder.png",
+          "tag": "proposal: toy Monte Carlo (paper Fig. 15)"
+        },
+        "orig_c": 8,
+        "orig_s": 3,
+        "action": "VISUAL"
+      },
+      {
+        "head": "Homing the knob",
+        "text": "The revision adds a toy-tested hypothesis: self-tuning the knob by homing. A local rule can bring kappa near kappa c without hand tuning, if it has a signal that peaks there, here an anisotropy cost. Like CNC homing to a limit switch, the knob is dithered, steps at full rate toward the better side, and shrinks its step only on a confirmed sign flip. On an O four toy on an eight-link BCC grid, with kappa c about 0.1495, all twelve runs locked, from hot and cold starts, about 0.006 above kappa c.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig16_homing.png",
+          "tag": "proposal: toy-tested hypothesis (paper Fig. 16)"
+        },
+        "orig_c": 8,
+        "orig_s": 5,
+        "action": "VISUAL"
+      },
+      {
+        "head": "The hierarchy, restated",
+        "text": "Here is the sobering number. To obtain v equals 246 GeV with Planck spacing requires kappa minus kappa c of order ten to the minus thirty-four. The paper is explicit that this is the hierarchy problem restated on the lattice, not a solution. In the pure Standard Model, radiative symmetry breaking does not supply the offset, because the top quark contribution dominates with the wrong sign.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$v^2 \\propto \\Delta\\kappa = \\kappa-\\kappa_c$",
+            "$v = 246$ GeV at Planck spacing $\\Rightarrow |\\kappa-\\kappa_c| \\sim 10^{-34}$",
+            "= hierarchy problem restated, not solved"
+          ],
+          "tag": "toy-model result"
+        },
+        "orig_c": 8,
+        "orig_s": 6,
+        "action": "KEEP"
+      },
+      {
+        "head": "Caveats",
+        "text": "The caveats: the lattices are small, gauge fields and the top quark are not included, the hypercubic lattice breaks rotational symmetry, and the conversion to GeV is schematic. The homing rule still has hand-set constants, and getting from ten to the minus three down to ten to the minus thirty-four is not addressed.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Lattices are small; gauge fields and the top quark are not included",
+            "Hypercubic lattice breaks rotational symmetry",
+            "Conversion to GeV is schematic",
+            "Homing rule still has hand-set constants",
+            "Getting from 10⁻³ down to 10⁻³⁴ is not addressed"
+          ],
+          "tag": "caveat"
+        },
+        "orig_c": 8,
+        "orig_s": 7,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 8
+  },
+  {
+    "title": "Chapter 9 · Steps Toward Gravity",
+    "scenes": [
+      {
+        "head": "Chapter 9",
+        "text": "Chapter nine. Steps Toward Gravity.",
+        "vis": "title",
+        "props": {
+          "sub": "Hypotheses and worked examples (Secs. 6.14, 6.15, 6.18)"
+        },
+        "orig_c": 9,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "Rigid nodes, varying workload",
+        "text": "None of what follows is derived from a node rule yet; these are candidate paths and worked examples. The nodes are rigid. Mass-energy does not bend them; it changes the workload of nearby nodes, and so the cost of routing a signal and the rate of local clocks. In weak-field general relativity, the metric can be read as a refractive index, n of r, about one plus two G M over r c squared, an optical-metric picture going back to Gordon in 1923. Here c over n is the speed a distant observer infers, a coordinate delay. Light measured locally still moves at c.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$ds^2 \\approx -(1-\\frac{2GM}{rc^2})\\,c^2dt^2 + (1+\\frac{2GM}{rc^2})\\,d\\mathbf{x}^2$",
+            "$n(r) \\;\\approx\\; 1 + \\frac{2GM}{rc^2}$"
+          ],
+          "tag": "standard GR (weak field) · ledger reading is a proposal"
+        },
+        "orig_c": 9,
+        "orig_s": 1,
+        "action": "TEXT"
+      },
+      {
+        "head": "Planck-unit bookkeeping",
+        "text": "The key identity: G M over r c squared equals mass in Planck masses times inverse distance in Planck lengths. The Sun's volume is about 3.3 times ten to the 131 cubic Planck lengths, which holds about 4.3 times ten to the 131 nodes of the body-centred grid, so its mean workload is about 2.1 times ten to the minus ninety-four Planck masses per node. Each share is tiny; the effect comes only from the sum.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$\\dfrac{GM}{rc^2} = \\dfrac{M}{m_P}\\cdot\\dfrac{l_P}{r}$",
+            "Sun: volume $\\approx 3.3\\times 10^{131}$ cubic Planck lengths",
+            "$\\approx 4.3\\times 10^{131}$ BCC nodes; mean load $\\approx 2.1\\times 10^{-94}\\,m_P$ per node"
+          ],
+          "tag": "standard identity · applied by the proposal"
+        },
+        "orig_c": 9,
+        "orig_s": 2,
+        "action": "TEXT"
+      },
+      {
+        "head": "Solar light deflection",
+        "text": "The Sun was coarse-grained into up to about a million cells, with masses following Eddington's standard polytrope model, and the deflection of a ray grazing the limb was summed cell by cell. It converges to four G M over R c squared, 1.751 arc seconds, with a relative difference of about ten to the minus nine. The paper is explicit that this is expected by construction. Clock slowdown alone gives half of that value, 0.875 arc seconds. The full value needs an equal extra routing cost per link. A load-first link rule supplies that equal cost at toy level, but it is not yet derived from a full node rule; that is open problem seven.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig18_deflection.png",
+          "tag": "proposal: worked example (paper Fig. 18, Sec. 6.12)"
+        },
+        "orig_c": 9,
+        "orig_s": 3,
+        "action": "TEXT"
+      },
+      {
+        "head": "Mercury, node-summed field",
+        "text": "Section 6.12 applies the same node-summed solar field to Mercury's orbit. This figure shows the perihelion direction drifting over two hundred orbits, and the simulated advance against the post-Newtonian factor, two plus two gamma minus beta, over three; the dashed line is 42.98 arc seconds per century times that factor. The paper's caveat for this figure: gamma and beta were borrowed from the post-Newtonian equations of general relativity and inserted, not derived.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig20_mercury.png",
+          "tag": "caveat: PPN gamma, beta inserted (paper Fig. 20, Sec. 6.12)"
+        },
+        "orig_c": 9,
+        "orig_s": 4,
+        "action": "TEXT"
+      },
+      {
+        "head": "Clock relay",
+        "text": "Section 6.13 goes further, without a figure. If a node's clock rate is relayed between neighbours, and each hop compounds the slowdown rather than adding to it, the time part of the metric becomes e to the minus two U, giving beta equal to one. In simulation, the compounding relay gave 42.98 arc seconds per century, 42.91 from the orbit integration, against about 43 observed. An additive relay gave 50.1, which the paper excludes. A strictly neighbour-relayed clock produced compounding without it being imposed, with beta reaching 0.9992 on the finest grid. Gamma equals one is supplied only at toy level, by the load-first link rule; that is open problem seven.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$g_{00} = e^{-2U} \\;\\Rightarrow\\; \\beta = 1$",
+            "compounding: $42.98''$/cy ($42.91$ from orbit integration)    observed: $\\approx 43''$",
+            "additive relay: $50.1''$ (excluded)"
+          ],
+          "tag": "proposal: simulation (Sec. 6.13) · gamma = 1 assumed"
+        },
+        "orig_c": 9,
+        "orig_s": 5,
+        "action": "TEXT"
+      },
+      {
+        "head": "Hiding the rest frame",
+        "text": "A rigid grid defines a rest frame. Following the Lorentz–Poincaré reading presented by Bell, a preferred server frame may exist yet stay undetectable. Two toys test this. Waves on a simple cubic lattice slow by a direction-dependent amount of order k a squared. And here, sine-Gordon kinks re-plotted on fixed nodes contract by exactly one over gamma, with energy gamma m within 0.04 percent up to 0.95 c, while much wider than the spacing. Near the spacing, they radiate, slow, and pin.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig12_13.png",
+          "tag": "proposal: toy simulation (paper Figs. 12 and 13, Sec. 6.4)"
+        },
+        "orig_c": 9,
+        "orig_s": 6,
+        "action": "TEXT"
+      },
+      {
+        "head": "A new constraint",
+        "text": "The conclusion, for these update rules: direction dependence and departures from Lorentz contraction both fall off as the pattern size over the spacing, to the minus two. That yields a new constraint: physical particles must be much larger than one node. A proton, with a charge radius of about 0.84 femtometres, spans of order ten to the twenty Planck lengths, so in this picture it is a very large pattern. The paper flags the remaining challenge: radiative corrections in virtual loops could carry grid anisotropy down to low energies.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Grid effects ∝ (pattern size / spacing)⁻²",
+            "Proton (~0.84 fm) spans of order 10²⁰ Planck lengths",
+            "Particles must be much larger than one node",
+            "Open: radiative corrections in virtual loops"
+          ],
+          "tag": "caveat: toy result, open challenge"
+        },
+        "orig_c": 9,
+        "orig_s": 7,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 9
+  },
+  {
+    "title": "Chapter 10 · Black Holes Without Singularities",
+    "scenes": [
+      {
+        "head": "Chapter 10",
+        "text": "Chapter ten. Black Holes Without Singularities.",
+        "vis": "title",
+        "props": {
+          "sub": "Hypotheses (Secs. 6.16–6.17)"
+        },
+        "orig_c": 10,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "Exterior unchanged, finite core",
+        "text": "Far from the core, the network is assumed to reduce to general relativity, so horizons, Event Horizon Telescope shadows, and LIGO and Virgo ringdowns are unchanged. Inside, with a minimum node size, curvature is bounded at roughly one over the Planck length squared, and density at roughly the Planck density, about five times ten to the ninety-six kilograms per cubic metre. The singularity is a candidate to be replaced by a finite, maximally loaded core. Precedents include the big bounce of loop quantum cosmology, regular black holes of Bardeen and Hayward, Planck stars, and Markov's limiting density.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "curvature $\\lesssim 1/l_P^2$",
+            "$\\rho_P = c^5/(\\hbar G^2) \\approx 5\\times10^{96}\\ \\mathrm{kg\\,m^{-3}}$",
+            "precedents: LQC bounce · Bardeen · Hayward · Planck stars · Markov"
+          ],
+          "tag": "proposal: finite core (hypothesis)"
+        },
+        "orig_c": 10,
+        "orig_s": 1,
+        "action": "KEEP"
+      },
+      {
+        "head": "Node saturation",
+        "text": "Section 6.18 turns this into a rough numerical estimate, using a placeholder rule that no node carries more than about one Planck mass. A mass M then cannot be packed below a minimum radius, R min, counted in nodes of the body-centred grid. General relativity's Kretschmann curvature grows as one over R to the sixth, without limit. With the cap it levels off at about 1421 over the Planck length to the fourth, the same for every mass, because the saturated density is always about the Planck density. The paper's recommended form is a frame-independent limit on curvature, and this toy sets the numbers.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "$R_{\\min}$ counted in nodes of the body-centred grid",
+            "$K$ grows as $1/R^6$ in GR, without limit",
+            "with the cap, $K$ levels off at $\\approx 1421/l_P^4$"
+          ],
+          "tag": "proposal: placeholder cap (Sec. 6.18)"
+        },
+        "orig_c": 10,
+        "orig_s": 2,
+        "action": "TEXT"
+      },
+      {
+        "head": "Curvature levels off",
+        "text": "This figure shows the levelling-off for the Sun, one kilogram, and one Planck mass. The saturated radius is about 4.1 times ten to the minus twenty-three metres for the Sun, far inside its three-kilometre horizon. For the Sun as it is, the change from general relativity is around four times ten to the minus ninety-four, so the light-bending and Mercury examples are unchanged. In this toy, a horizon forms only above about 0.15 Planck masses, about 3.3 times ten to the minus nine kilograms.",
+        "vis": "img",
+        "props": {
+          "file": "/workspace/ledger_redo/work/e2_v4/figs/fig21_node_cap.png",
+          "tag": "proposal: toy (paper Fig. 21)"
+        },
+        "orig_c": 10,
+        "orig_s": 3,
+        "action": "TEXT"
+      },
+      {
+        "head": "Caveats",
+        "text": "The caveats: the cap value is a placeholder, not derived from the node rules; the minimum black-hole mass is toy-dependent; and the fate of a fully loaded core, including bounce or white-hole outcomes, is left open, as is how information escapes in Hawking radiation, following the Page curve.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Cap value: placeholder, not derived",
+            "Minimum black-hole mass: toy-dependent",
+            "Fate of the core (bounce, white hole): open",
+            "Information release / Page curve: open"
+          ],
+          "tag": "caveat"
+        },
+        "orig_c": 10,
+        "orig_s": 4,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 10
+  },
+  {
+    "title": "Chapter 11 · Testable Predictions",
+    "scenes": [
+      {
+        "head": "Chapter 11",
+        "text": "Chapter eleven. Testable Predictions.",
+        "vis": "title",
+        "props": {
+          "sub": "What would count against the proposal (Sec. 7)"
+        },
+        "orig_c": 11,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "The testable claim",
+        "text": "A framework that only restates quantum mechanics cannot be tested. The ledger's distinct physical claim is discreteness at roughly the Planck scale.",
+        "vis": "bul",
+        "props": {
+          "tag": "proposal: testable",
+          "items": [
+            "A framework that only restates quantum mechanics cannot be tested",
+            "The ledger's distinct physical claim is discreteness at roughly the Planck scale"
+          ]
+        },
+        "orig_c": 11,
+        "orig_s": 1,
+        "action": "TEXT"
+      },
+      {
+        "head": "Existing constraints",
+        "text": "Observations already constrain this. From GRB 090510, Fermi found no evidence of Lorentz-invariance violation, with a lower limit above 1.2 times the Planck energy on a linear effect. From GRB 221009A, the brightest burst ever recorded, LHAASO set limits around ten to the twenty GeV, roughly ten times the Planck energy. A naive regular grid with an order-one coefficient is therefore disfavored; the data require xi of about 0.1 or less.",
+        "vis": "grb",
+        "props": {},
+        "orig_c": 11,
+        "orig_s": 2,
+        "action": "KEEP"
+      },
+      {
+        "head": "Quadratic, not linear",
+        "text": "The paper's response has two parts. First, the lattice rule it tested produces no linear term; its leading effect is quadratic. For the wave rule on the body-centred grid, the speed difference between the axis and body-diagonal directions is E over the Planck energy, squared, divided by eighteen, with axis signals fastest. For a 31 GeV photon, like the highest-energy photon from GRB 090510, that is about 3.6 times ten to the minus thirty-seven. Second, the paper excludes a random, causal-set-like network.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "lattice rule tested: no linear term; leading effect is quadratic",
+            "BCC: axis vs body-diagonal speed difference $\\approx (E/E_P)^2/18$ (axis fastest)",
+            "31 GeV (GRB 090510): $\\approx 3.6\\times 10^{-37}$"
+          ],
+          "tag": "proposal: lattice toy (Secs. 6.1, 6.15, 7.8)"
+        },
+        "orig_c": 11,
+        "orig_s": 3,
+        "action": "TEXT"
+      },
+      {
+        "head": "Gravity-mediated entanglement",
+        "text": "The paper keeps one experiment as a consistency check: gravity-mediated entanglement, as proposed by Bose and colleagues and by Marletto and Vedral in 2017. Two small masses, each in a superposition of two locations, interact only through gravity. In the ledger, each branch loads nodes differently, so the expectation is that entanglement would be observed. A null result, with a working experiment, would count against the model. The caveat: this is an expectation, not a derivation, and it matches other quantum treatments of gravity, so a positive result would not single out this model.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Bose et al. 2017; Marletto & Vedral 2017",
+            "Ledger expectation: entanglement observed",
+            "Null result (working experiment) counts against",
+            "Positive result would not single out the model"
+          ],
+          "tag": "proposal: testable (Sec. 7.4)"
+        },
+        "orig_c": 11,
+        "orig_s": 4,
+        "action": "TEXT"
+      },
+      {
+        "head": "Frequency ceiling and w = −1",
+        "text": "Two more commitments. The network's clock rate sets a hard frequency ceiling, at energies of order the Planck energy, about five and a half times the Planck energy in the paper's estimate. No physical wave or particle should exceed it. And the flat per-node vacuum cost commits the model to dark energy with w equal to minus one exactly. The paper states that a confirmed time-varying dark energy, as hinted by recent DESI results, would rule it out.",
+        "vis": "eq",
+        "props": {
+          "eqs": [
+            "frequency ceiling at energies of order the Planck energy",
+            "($\\sim 5.5\\,E_P$ in the paper's estimate)",
+            "$w = -1$  exactly"
+          ],
+          "tag": "proposal: testable (Secs. 7.6–7.7)"
+        },
+        "orig_c": 11,
+        "orig_s": 6,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 11
+  },
+  {
+    "title": "Chapter 12 · Open Problems",
+    "scenes": [
+      {
+        "head": "Chapter 12",
+        "text": "Chapter twelve. Open Problems.",
+        "vis": "title",
+        "props": {
+          "sub": "Twenty-seven open problems, three framework objectives"
+        },
+        "orig_c": 12,
+        "orig_s": 0,
+        "action": "KEEP"
+      },
+      {
+        "head": "Open problems I",
+        "text": "The list of open problems stands at twenty-six: nineteen on the client side and seven on the server side. Among the most central: derive the Born read-out rule, whose remaining assumption is the energy-share read, rather than postulate it; specify a concrete network tensor and update rule that reproduce relativistic quantum field theory; show that server-side ordering of updates stays unobservable to clients; and make the mass-loads-the-server idea quantitative, recovering Einstein's field equations and the equivalence principle.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "26 open problems: 19 client-side, 7 server-side",
+            "Derive the Born read-out (energy-share read still assumed), rather than postulate it",
+            "Concrete tensor + update rule → relativistic QFT",
+            "Server-side ordering unobservable",
+            "Mass loads the server → Einstein equations"
+          ],
+          "tag": "open problem"
+        },
+        "orig_c": 12,
+        "orig_s": 1,
+        "action": "TEXT"
+      },
+      {
+        "head": "Open problems II",
+        "text": "Items now addressed at toy level include the factor of two in light bending, and beta and gamma for Mercury, through a load-first link rule; they are still not derived from a full node rule. The cosine-squared odds of the shared record are reproduced with the energy-share read assumed, not derived. Section 8 adds framework objectives: a Born rule from local projection, Lorentz invariance under radiative corrections, and an anomaly-free chiral gauge sector.",
+        "vis": "bul",
+        "props": {
+          "items": [
+            "Factor 2 in bending; β, γ for Mercury: addressed at toy level (load-first link), not derived from a full node rule",
+            "cos² odds of the shared record: reproduced with the energy-share read assumed, not derived",
+            "Saturation cap, minimum black-hole mass: still open",
+            "Chiral modes + weak gauge field: still open",
+            "Sec. 8: local Born rule · radiative LI · chiral gauge"
+          ],
+          "tag": "open problem"
+        },
+        "orig_c": 12,
+        "orig_s": 2,
+        "action": "TEXT"
+      }
+    ],
+    "orig_c": 12
+  },
+  {
+    "title": "Outro",
+    "scenes": [
+      {
+        "head": "Summary",
+        "text": "To summarize. The Space-Ledger is a potential candidate hypothesis: spacetime as a discrete, entangled network that holds the quantum state, with non-locality located server-side and a local, light-speed-limited client world. The revised paper adds a finiteness principle, toy checks of read-out rules and of a shared-record Bell test, worked examples toward gravity, a finite black-hole core, and new testable commitments. Much of it reorganizes standard physics; its distinct claims are discreteness, a read-out postulate, and those concrete commitments. Whether it survives depends on the open problems and on future data. The paper is by Edmond Ying. Thanks for watching.",
+        "vis": "title",
+        "props": {
+          "sub": "A speculative proposal · reorganizes standard physics · open to test"
+        },
+        "orig_c": 13,
+        "orig_s": 0,
+        "action": "KEEP"
+      }
+    ],
+    "orig_c": 13
+  }
+]
