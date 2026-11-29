@@ -101,7 +101,7 @@ Locality on the client side is built into this structure: $\hat{U}_{\text{net}}$
 
 ---
 
-**Concrete network cycle (Hypothesis).** One concrete cycle: on each tick, every node pairs with its neighbours along the 8 corner links in a checkerboard pattern. Each pair applies a small reversible mix, and each amplitude moves at most one node per tick, which fixes the light cone. A single fixed handedness on the BCC grid leaves a linear, direction-dependent dispersion ($E_{\mathrm{QG},1}\approx 4.5\,E_P$), which the Fermi and LHAASO GRB bounds exclude (Sec. 6.15). The cycle must therefore alternate handedness ($E_+, V_+, E_-, V_-$), which cancels the linear term and leaves only an $(E/E_P)^2$ subluminal deviation, or else use the wave rule directly. The extra doubler modes and the per-mass limiting speed remain open (open problem 11).
+**Concrete network cycle (Hypothesis).** One concrete cycle: on each tick, every node pairs with its neighbours along the 8 corner links in a checkerboard pattern. Each pair applies a small reversible mix, and each amplitude moves at most one node per tick, which fixes the light cone. A single fixed handedness on the BCC grid leaves a linear, direction-dependent dispersion ($E_{\mathrm{QG},1}\approx 4.5\,E_P$), which the Fermi and LHAASO GRB bounds exclude (Sec. 6.15). The cycle must therefore alternate handedness ($E_+, V_+, E_-, V_-$), which cancels the linear term and leaves only an $(E/E_P)^2$ subluminal deviation, or else use the wave rule directly. The per-mass limiting speed remains open (open problem 15).
 
 ## 3. The Double-Slit Protocol: Topological Routing
 
@@ -565,16 +565,16 @@ with $S^{\pm}$ taken at $m=0$ (so the mixing budget above is not engaged). This 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Four-component node with Wilson layer: smallest doubler gap and low-energy light speed versus the Wilson angle $\varphi$ (gap in units of $E_P \approx 1.22\times10^{19}$ GeV, converted from the frequency per tick with $\hbar/\tau = (\sqrt{3}/c_0(\varphi))\,E_P$; speed $c_0$ in units of $a/2$ per tick, the axis reach; the corner hop $\ell_P = \sqrt{3}\,a/2$ per tick is $\sqrt{3}$ times this). The tabulated gaps are the smallest frequency found outside a neighbourhood of radius 0.3 of every reciprocal lattice vector $\pi g$ ($g$ an integer triple of even sum). On the one-orbit lattice each such neighbourhood is a neighbourhood of $\Gamma$, so the twelve edge labels with two components at $\pm\pi$, which are $\Gamma$, are excluded as $\Gamma$ and not as doublers. At $\varphi=1.4$ the tabulated $0.144$ ($0.082$ per tick) is the smallest doubler gap of the rule.}
+\caption{Four-component node with Wilson layer: smallest doubler gap and low-energy light speed versus the Wilson angle $\varphi$ (gap in units of $E_P \approx 1.22\times10^{19}$ GeV, converted from the frequency per tick with $\hbar/\tau = (\sqrt{3}/c_0(\varphi))\,E_P$; speed $c_0$ in units of $a/2$ per tick, the axis reach; the corner hop $\ell_P = \sqrt{3}\,a/2$ per tick is $\sqrt{3}$ times this). The tabulated gaps are the lowest interior valley: the actual doubler minimum outside each neighbourhood of a reciprocal lattice vector $\pi g$ ($g$ an integer triple of even sum). On the one-orbit lattice each such neighbourhood is a neighbourhood of $\Gamma$, so the twelve edge labels with two components at $\pm\pi$, which are $\Gamma$, are excluded as $\Gamma$ and not as doublers. At $\varphi=1.4$ the tabulated $0.144$ ($0.082$ per tick) is the smallest doubler gap of the rule.}
 \label{tab:dirac4}
 \begin{tabular}{lccc}
 \hline
 $\varphi$ & Smallest gap ($E_P$) & Gap (GeV) & Light speed $c_0$ ($a/2$ per tick) \\
 \hline
-0.5 & 0.578 & $7.1\times10^{18}$ & 0.650 \\
-0.8 & 0.569 & $6.9\times10^{18}$ & 0.797 \\
+0.5 & 0.579 & $7.1\times10^{18}$ & 0.650 \\
+0.8 & 0.568 & $6.9\times10^{18}$ & 0.797 \\
 1.0 & 0.455 & $5.5\times10^{18}$ & 0.884 \\
-1.2 & 0.305 & $3.7\times10^{18}$ & 0.949 \\
+1.2 & 0.304 & $3.7\times10^{18}$ & 0.949 \\
 1.4 & 0.144 & $1.8\times10^{18}$ & 0.989 \\
 1.5 & 0.061 & $7.4\times10^{17}$ & 0.998 \\
 $\pi/2$ & 0 (doublers return) & -- & 1.000 \\
@@ -1059,7 +1059,7 @@ We extend the neighbour-only clock relay to a 3D BCC grid in which links also ca
 
 #### 6.15 Energy-Dependent Dispersion on the BCC Grid (Hypothesis)
 
-We compared group velocity against energy for three propagation rules and fitted the deviation as $|1 - v_g| \propto (E/E_P)^n$. *(i) The wave rule* (a nearest-neighbour wave update on the 8-link BCC grid) gives $n = 2$ with no linear term. The axis-to-diagonal coefficients are $1/24$, $1/12$ and $7/72$ for [100], [110] and [111] (sim matches analytic to $\le 1.5\times10^{-5}$), so the axis is fastest and the body diagonal slowest. This passes the current time-of-flight bounds. *(ii) The single-handed BCC Weyl quantum cellular automaton* (D'Ariano & Perinotti 2014) has a linear, direction-dependent term with $E_{\mathrm{QG},1} \approx 4.5\,E_P$, superluminal along some diagonals. That fails the Fermi GRB 090510 bound (Vasileiou et al. 2013, $E_{\mathrm{QG},1} > 7.6\,E_P$) and the LHAASO GRB 221009A bound ($1.1\times10^{20}$ GeV $= 9.0\,E_P$ superluminal, $1.0\times10^{20}$ GeV $= 8.2\,E_P$ subluminal). This corrects an earlier estimate that it passed by a factor of two. The alternating-handedness variant cancels the linear term, leaving only an $(E/E_P)^2$ subluminal deviation (open problem 11). *(iii) A Poisson-sprinkled (random) grid* survives only if its arrival-time blur scales as $E/E_P$ and its scattering as $E^4$.
+We compared group velocity against energy for three propagation rules and fitted the deviation as $|1 - v_g| \propto (E/E_P)^n$. *(i) The wave rule* (a nearest-neighbour wave update on the 8-link BCC grid) gives $n = 2$ with no linear term. The axis-to-diagonal coefficients are $1/24$, $1/12$ and $7/72$ for [100], [110] and [111] (sim matches analytic to $\le 1.5\times10^{-5}$), so the axis is fastest and the body diagonal slowest. This passes the current time-of-flight bounds. *(ii) The single-handed BCC Weyl quantum cellular automaton* (D'Ariano & Perinotti 2014) has a linear, direction-dependent term with $E_{\mathrm{QG},1} \approx 4.5\,E_P$, superluminal along some diagonals. That fails the Fermi GRB 090510 bound (Vasileiou et al. 2013, $E_{\mathrm{QG},1} > 7.6\,E_P$) and the LHAASO GRB 221009A bound ($1.1\times10^{20}$ GeV $= 9.0\,E_P$ superluminal, $1.0\times10^{20}$ GeV $= 8.2\,E_P$ subluminal). This corrects an earlier estimate that it passed by a factor of two. The alternating-handedness variant cancels the linear term, leaving only an $(E/E_P)^2$ subluminal deviation (open problem 15). *(iii) A Poisson-sprinkled (random) grid* survives only if its arrival-time blur scales as $E/E_P$ and its scattering as $E^4$.
 
 #### 6.16 Extreme Objects: Black Holes and Core-Collapse Supernovae (Hypothesis)
 
