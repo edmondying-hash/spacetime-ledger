@@ -1413,7 +1413,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
     - *Load-first queue rule* (Sec. 6.12; Sec. 7.8). It treats every polarisation identically, and its light bending is isotropic to about 0.4%. Whether it carries direction-odd terms is not established.
 
     None of the last three is a vector field, so none of them settles the vector case.
-17. Radiative transmission of grid anisotropy (Sec. 6.4): determine whether the node update rule suppresses the transmission of grid anisotropy to low-energy physics through virtual-particle loops (Collins et al., 2004), for example through a protecting symmetry, without fine tuning.
+17. Radiative transmission of grid anisotropy (Sec. 6.4): determine whether the node update rule suppresses the transmission of grid anisotropy to low-energy physics through virtual-particle loops (Collins et al., 2004), for example through a protecting symmetry, without fine tuning. The exact cubic ($O_h$) symmetry of the BCC rule closes the cubic-anisotropy channel at dimension 4 for scalar, Dirac and Maxwell fields, so direction dependence first enters at dimension 6, suppressed by $(E/E_P)^2$. The remaining threat is the rotation-invariant, species-dependent speed shift of Collins et al. (2004), which stays open until the rule generates an interaction vertex from which a loop can be computed.
 
 **Dark matter and halos.**
 
