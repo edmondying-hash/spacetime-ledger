@@ -1196,7 +1196,49 @@ In ledger terms, the vacuum is the server's idle traffic (Sec. 6.6). The problem
 
 **Contrast with emergent gravity.** Some proposals, such as Verlinde's emergent gravity (2017), aim to explain the phenomena attributed to dark matter with no dark matter at all, as an additional gravitational effect of the underlying microscopic degrees of freedom. Such approaches face difficulty with cluster observations, including the mass–gas offset in the Bullet Cluster. The ledger model does not take that route.
 
-**Dark matter as a light scalar ripple (Hypothesis).** We postulate that dark matter and the Higgs are different things delivered by a similar server-side mechanism: a scalar field held as an internal state at every node, whose ripples are client-side apps. The Higgs is the heavy, short-lived setting; dark matter would be a very light, stable, symmetry-protected setting (axion-like, "fuzzy"; Hu, Barkana & Gruzinov, 2000; Hui et al., 2017) coupled to nothing visible. Its halos act as gravity wells, a scaffolding into which ordinary matter falls, and it bends light only through the nodes' load. A $128^3$ Schrödinger–Poisson toy (local per-node updates except the gravity solve) forms a halo whose soliton core matches the known ground-state profile within 3–6% (cf. Schive, Chiueh & Broadhurst, 2014), with persistent granules (density fluctuations of about 100% rms) and growth suppressed below the Jeans scale, the fuzzy signature. Mass is conserved to $3\times10^{-12}$ and energy to about 0.01%. *Caveat: the outer halo falls as about $r^{-2.3}$ rather than the NFW $r^{-3}$ in this isolated, non-expanding box, and more run time did not steepen it. A rerun on an expanding grid with ongoing infall gave the same settled slope (about $r^{-2.3}$, briefly near $r^{-3.3}$ during one infall burst), which we take as within range given the unresolved core and single seed. Lyman-alpha bounds push the particle mass above about $2\times10^{-21}$ eV (Iršič et al., 2017), in tension with kpc-sized cores.*
+**Dark matter as a light scalar ripple (Hypothesis).** We postulate that dark matter and the Higgs are different things delivered by a similar server-side mechanism: a scalar field held as an internal state at every node, whose ripples are client-side apps. The Higgs is the heavy, short-lived setting; dark matter would be a very light, stable, symmetry-protected setting (axion-like, "fuzzy"; Hu, Barkana & Gruzinov, 2000; Hui et al., 2017) coupled to nothing visible. Its halos act as gravity wells, a scaffolding into which ordinary matter falls, and it bends light only through the nodes' load. A $128^3$ Schrödinger–Poisson toy (local per-node updates except the gravity solve) forms a halo whose soliton core matches the known ground-state profile within 3–6% (cf. Schive, Chiueh & Broadhurst, 2014), with persistent granules (density fluctuations of about 100% rms) and growth suppressed below the Jeans scale, the fuzzy signature. Mass is conserved to $3\times10^{-12}$ and energy to about 0.01%. *Caveat: the outer halo falls as about $r^{-2.3}$ rather than the NFW $r^{-3}$ in this isolated, non-expanding box, and more run time did not steepen it. A rerun on an expanding grid with ongoing infall gave the same settled slope (about $r^{-2.3}$, briefly near $r^{-3.3}$ during one infall burst), which we take as within range given the unresolved core and single seed (that $128^3$ rerun did not resolve the halo cores); the pre-registered test on a finer BCC grid (open problem 19) was uninformative. Lyman-alpha bounds push the particle mass above about $2\times10^{-21}$ eV (Iršič et al., 2017), in tension with kpc-sized cores.*
+
+**Outer halo slope on an expanding BCC grid (open problem 19, pre-registered).** Open problem 19 asks a single question. If the light-scalar toy is rerun on an expanding grid with ongoing infall, does the outer halo profile steepen to $r^{-3}$? We tested this once, under rules fixed before any code was written.
+
+The setup was as follows:
+
+- Comoving Schrödinger–Poisson evolution in an Einstein–de Sitter background, in units $\hbar/m = H_0 = 1$ with mean comoving density 1.
+- Initial power $P(k)\propto k^{-2.5}T^2(k)$ and one seed.
+- A genuine body-centred cubic lattice of $2\times210^3$ sites with the 8-corner stencil, in a periodic comoving box of side $L = 12.8$. The effective spacing is $d = 0.048$.
+- Evolution from $a = 0.05$ to $a = 3.0$, with infall supplied only by the surrounding field.
+
+The score is the log-slope of the shell-mean density over $[0.5, 1]\,r_{\mathrm{vir}}$, averaged over qualifying halos at $a = 2.0$, $2.5$ and $3.0$. The prediction is met if this mean slope and its $\pm2\sigma$ band lie inside $-2.65$ to $-3.50$.
+
+A halo counts only if it meets six selection cuts fixed in advance:
+
+1. The halo is resolved: $0.5\,r_{\mathrm{vir}}\ge 6d$.
+2. The core is resolved: $r_{1/2}\ge 1.5d$.
+3. The core sits well inside the window: $0.5\,r_{\mathrm{vir}}\ge 4\,r_{1/2}$.
+4. The halo is contained in the box: $r_{\mathrm{vir}}\le L/8$.
+5. The phase is resolved: at most 10% of the virial mass sits at sites where the phase step to a neighbour exceeds $\pi/2$.
+6. All eight shells are non-empty.
+
+The outcome is labelled UNINFORMATIVE when fewer than two scored snapshots or fewer than three halos qualify. This is rule U1.
+
+**Outcome: UNINFORMATIVE (rule U1).** The run reached $a = 3.0$ without hitting any resource limit. Mass was conserved to $1.2\times10^{-9}$ or better at every scored snapshot. Two halos were found at each scored snapshot, and none of them met all six cuts. No snapshot and no halo qualified, so the mean slope was never formed.
+
+- **The largest halo** met the halo-size, window and containment cuts but missed two:
+  - Its core was unresolved: $r_{1/2} = 1.25\,d$, against the required $1.5\,d$.
+  - Its phase was unresolved: the field fractions were 0.28, 0.18 and 0.44, above the limit of 0.10.
+- **The second halo** was too small and too compact at every scored snapshot:
+  - Half its virial radius spanned only 0.9 to 5.1 spacings, against the required 6 (cut 1).
+  - Its virial radius was only 0.3 to 3.7 core radii, against the required 8 (cut 3).
+  - At $a = 2.0$ it also missed the shell cut (cut 6): not all eight shells were non-empty.
+  - It met the core, containment and phase cuts (cuts 2, 4 and 5) at all three snapshots, and the shell cut at $a = 2.5$ and $3.0$.
+
+The window slopes of these halos, and those from the earlier estimator, were recorded but not scored. They fall on both sides of $-2.65$ and are not evidence either way. The prediction is therefore neither met nor missed, and open problem 19 remains open.
+
+**What a decisive test needs.** It needs scored halos that meet the pre-registered cuts:
+
+- Halo cores that span at least 1.5 lattice spacings.
+- A phase resolved over at least 90% of the virial mass.
+- Halos large enough that half the virial radius spans six spacings and four core radii.
+- At least three such halos over at least two late snapshots, scored once under rules fixed before the run.
 
 **Side note: an alternative reading as shared-hardware contention (speculative, not tested).** As an alternative only, dark matter could be the load of a second routine running on the same nodes: a background process that is never read, so its states are never locked into outcomes (Sec. 3.3) and it stays uncollapsed, with a high-entropy profile unlike the visible sector. Lacking any radiating channel (no photon-like links to the visible sector or within itself), the background load cannot shed kinetic energy, so it clusters into extended virialized halos but cannot cool and condense into stars or planets. Its work draws on the same node cycles, so it would slow the local update rate and raise routing cost by the load mechanism of Sec. 6.11, and would be felt through gravity only. With no gauge coupling to the visible sector it would be collisionless and dark. A simpler variant, in which the shared substrate acts as a low-pass filter that spatially blurs the visible load, is weaker: a blur would follow the visible gas and would fail the Bullet Cluster offset. A link to the matter–antimatter asymmetry (Sec. 3.6), with antimatter held in the background routine, is possible but not required and is not argued here. *Open problem:* the background load would have to be about 5.4 times the visible baryonic load (dark matter is about 84% of all matter), and nothing in this picture yet explains that ratio. We see no way to test this reading at present. In computing terms, the background load behaves like a client app executing only no-op instructions: each cycle adds load (gravity) and the app drifts along the load map like any other, but it performs no input or output, so it never couples to light or to the visible sector. Unlike a halt, which would add load once and then vanish, a no-op loop keeps running, which is why the halos it forms persist.
 
