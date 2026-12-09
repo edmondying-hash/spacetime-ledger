@@ -467,14 +467,14 @@ Rules of this kind are quantum walks, or quantum cellular automata. In the long-
 
 - Copying from a neighbour in place wipes the data.
 - Averaging with a neighbour leaks probability.
-- Updating pairs one after another in place keeps the total but lets an influence cross 26 cores in a single tick, which breaks the light cone.
+- Updating pairs one after another in place keeps the total but, in exact arithmetic, lets an influence cross 52 cores in a single tick, from core 11 to the last core, 63, which breaks the light cone.
 
 Only simultaneous pairwise updates keep probability, reversibility and the one-hop limit together.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Race-condition test on 64 cores with one register each (total probability 1 at start; rightmost non-zero core 11 at start).}
+\caption{Race-condition test on 64 cores with one register each (total probability 1 at start; rightmost non-zero core 11 at start). In the sequential row the adjacent pairs are updated in ascending order in one in-place sweep; in exact arithmetic the rightmost core after one tick is 63 for any pair gate whose transmission from the left core to the right core and whose retention on the right core are both non-zero.}
 \label{tab:race}
 \begin{tabular}{lccc}
 \hline
@@ -482,8 +482,8 @@ Update rule & Total prob., 1 tick & Total prob., 40 ticks & Rightmost core after
 \hline
 Checkerboard pairwise mix & 1.000000 & 1.000000 & 11 \\
 Naive in-place copy & 0 (wiped) & 0 & -- \\
-Naive averaging & 0.74 & 0.17 & 12 \\
-Sequential in-place mixes & 1.000000 & 1.000000 & 37 \\
+Naive averaging & 0.50 & 0.09 & 12 \\
+Sequential in-place mixes & 1.000000 & 1.000000 & 63 \\
 \hline
 \end{tabular}
 \end{table}
