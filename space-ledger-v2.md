@@ -1245,7 +1245,7 @@ The window slopes of these halos, and those from the earlier estimator, were rec
 
 *The Bullet Cluster in this reading (qualitative, not simulated).* In a cluster merger the visible gas couples electromagnetically, so the two gas clouds meet under ram pressure, shock, and slow near the collision center. The background load has no electromagnetic coupling and, within observational limits, little self-interaction (a cross-section per unit mass below about 1 cm$^2$ g$^{-1}$; Randall et al., 2008), so it passes through largely unhindered with its own momentum. Its load footprint therefore ends up ahead of the slowed gas, and the lensing peaks would sit offset from the baryons, as observed.
 
-**Status.** This reinterprets particle dark matter in ledger language. The light-scalar variant is tested only in a toy: its core, granules and small-scale suppression are reproduced, while the outer slope and the mass bound remain open (Sec. 9).
+**Status.** This reinterprets particle dark matter in ledger language. The light-scalar variant is tested only in a toy: its core, granules and small-scale suppression are reproduced, while the outer slope (Sec. 9) and the mass bound remain open. The three readings of dark matter given in this subsection are not shown to be one hypothesis.
 
 ## 7. Consistency Checks and Constraints
 
@@ -1395,7 +1395,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
 
 12. Three generations (Sec. 6.8): derive from the network why there are three resonance modes of the fermion excitation pattern, and their mass ratios, including whether the Koide relation follows, and likewise the neutrino mass-squared splittings, PMNS mixing angles and absolute neutrino mass scale.
 13. Higgs sector (Sec. 6.10): find a local network rule that settles at the *interacting* critical point without tuning (a form of self-organized criticality), rather than at the free value $\kappa_c = 1/8$.
-14. Derive $\lambda(M_{\text{Pl}}) \approx 0$ and the $10^{-17}$ ratio $m_H/M_{\text{Pl}}$ from the network; whether an extra hidden server-side field (scalar or gauge) is required to generate the electroweak scale is left to the server-side list (Sec. 9).
+14. Derive $\lambda(M_{\text{Pl}}) \approx 0$ and the $10^{-17}$ ratio $m_H/M_{\text{Pl}}$ from the network; whether an extra hidden server-side field (scalar or gauge) is required to generate the electroweak scale is left open.
 
 **Lattice, isotropy and Lorentz invariance.**
 
@@ -1418,7 +1418,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
 **Dark matter and halos.**
 
 
-18. Dark matter (Sec. 6.20): identify which network excitation dark matter is, why it loads the server but does not couple to the electromagnetic carriers. What sets its abundance is treated as a server-side event (Sec. 9, server-side list).
+18. Dark matter (Sec. 6.20): identify which network excitation dark matter is, why it loads the server but does not couple to the electromagnetic carriers. What sets its abundance is treated as a server-side event. **Status.** The node rule has no electromagnetic coupling for any excitation, loading rests on the proposal of Sec. 6.11, and the identity and the abundance are not derived.
 19. Outer halo slope (Sec. 6.20): rerun the light-scalar toy on an expanding grid with ongoing infall and test whether the outer profile steepens to $r^{-3}$.
 
 **Server side: open to suggestion.** Server-side events are named only by their measured client-side effects; their mechanisms are not modelled here and are open to suggestion. To remain testable, each proposed event must name an effect that can be measured.
