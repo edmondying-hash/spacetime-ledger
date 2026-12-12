@@ -1102,7 +1102,7 @@ The nuclear limit is client-side, well understood, and can be exceeded; the Plan
 
 #### 6.17 Black Holes Without Singularities (Hypothesis)
 
-This subsection develops the "No singularities" remark made earlier in Sec. 6 into a potential candidate picture of black-hole interiors. It does not follow from the node rules; it states what the ledger would have to reproduce and where it could differ from GR.
+This subsection develops the "No singularities" remark made earlier in Sec. 6 into a potential candidate picture of black-hole interiors. It does not follow from the node rules (open problem 10, Sec. 9); it states what the ledger would have to reproduce and where it could differ from GR.
 
 **Exterior: unchanged.** Far from the core, curvature is small compared with $1/l_P^2$, and the network is assumed to reduce to GR (Sec. 6.12). Horizons then form as in GR, and exterior observables are unchanged: the shadow images of the Event Horizon Telescope and the ringdown signals measured by LIGO/Virgo probe regions where any Planck-scale correction is expected to be negligible.
 
@@ -1387,7 +1387,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
 
 
 9. For black holes (Sec. 6.16): show that a server-side maximum node load at Planck density consistently replaces the GR singularity. (The supernova bounce is a client-side, nuclear-matter effect and needs no server-side explanation.)
-10. Black-hole cores (Sec. 6.17): compute the core structure from the node rules, including its maximum load, whether an inner horizon forms, and whether it is stable.
+10. Black-hole cores (Sec. 6.17): compute the core structure from the node rules, including its maximum load, whether an inner horizon forms, and whether it is stable. **Status.** The finite core is assumed, not derived from the node rules; the maximum load is set at Planck density by assumption; and whether an inner horizon forms, and whether the core is stable, are not yet answered.
 11. Node saturation (Sec. 6.18): derive from the node update rule a frame-independent cap (candidate: a limiting curvature on tensor invariants, which, through Einstein's equations, gives a collision energy $\sqrt{s}$ of at most about $E_P$ per node); add conditions for cases where scalar invariants vanish, such as plane gravitational waves; determine the cap value and the minimum black-hole mass (about $0.15\,m_P$ in the toy), both of which are toy-dependent; compute the saturated core dynamically during collapse and the fate of sub-threshold saturated objects; and decide whether any per-particle speed limit below $c$ exists (hidden-frame or doubly-special-relativity form). **Status.** The cap is a placeholder and is postulated, not derived from the node update rule; the numbers come from the rest-mass toy; no condition is yet given for cases where scalar invariants vanish, such as plane gravitational waves; the saturated core is not computed dynamically during collapse; and whether any per-particle speed limit below $c$ exists remains open.
 
 **Particles and mass.**
