@@ -1394,7 +1394,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
 
 
 12. Three generations (Sec. 6.8): derive from the network why there are three resonance modes of the fermion excitation pattern, and their mass ratios, including whether the Koide relation follows, and likewise the neutrino mass-squared splittings, PMNS mixing angles and absolute neutrino mass scale.
-13. Higgs sector (Sec. 6.10): find a local network rule that settles at the *interacting* critical point without tuning (a form of self-organized criticality), rather than at the free value $\kappa_c = 1/8$.
+13. Higgs sector (Sec. 6.10): find a local network rule that settles at the *interacting* critical point without tuning (a form of self-organized criticality), rather than at the free value $\kappa_c = 1/8$. **Status.** The tested homing rule locks about $+0.006$ above $\kappa_c$, the bias does not shrink between the two sizes tested ($L = 8$ and $L = 12$), and the rule has hand-set constants.
 14. Higgs scale (Sec. 6.10): derive $\lambda(M_{\text{Pl}}) \approx 0$ and the $10^{-17}$ ratio $m_H/M_{\text{Pl}}$ from the network; whether an extra hidden server-side field (scalar or gauge) is required to generate the electroweak scale is left open. **Status.** The paper reaches $\lambda(M_{\text{Pl}}) \approx 0$ only as a Standard Model running result, the ratio is restated and not derived, and the hidden-field question is open.
 
 **Lattice, isotropy and Lorentz invariance.**
