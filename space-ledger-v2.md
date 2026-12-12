@@ -795,7 +795,7 @@ This subsection records two finite-capacity statements for the network: a limit 
 
 **Link to Sec. 3.6.** Kobayashi and Maskawa (1973) showed that CP violation in the quark mixing matrix requires at least three generations; they shared the 2008 Nobel Prize in Physics for this work. Three generations are therefore the minimum structure that allows the kind of CP-violating bias Sec. 3.6 proposes. This is a structural requirement; it does not suggest that the generations exist for that reason.
 
-**Status.** There is no derivation yet of the generation masses or of the number three. Deriving three modes and their mass ratios from the network is an open problem (Sec. 9).
+**Status.** There is no derivation yet of the generation masses or of the number three. Deriving three modes and their mass ratios from the network is open problem 12 (Sec. 9).
 
 #### 6.9 Quantum Tunneling
 
@@ -1393,7 +1393,7 @@ The Space-Ledger framework restates quantum phenomena in terms of a quantized sp
 **Particles and mass.**
 
 
-12. Three generations (Sec. 6.8): derive from the network why there are three resonance modes of the fermion excitation pattern, and their mass ratios, including whether the Koide relation follows, and likewise the neutrino mass-squared splittings, PMNS mixing angles and absolute neutrino mass scale.
+12. Three generations (Sec. 6.8): derive from the network why there are three resonance modes of the fermion excitation pattern, and their mass ratios, including whether the Koide relation follows, and likewise the neutrino mass-squared splittings, PMNS mixing angles and absolute neutrino mass scale. **Status.** No working mode rule is yet identified, plain overtones of a uniform pattern miss the printed mass ratios, the Koide relation is an empirical relation that this paper does not explain, and the model does not currently predict the neutrino mass-squared splittings, the PMNS mixing angles, or the absolute neutrino mass scale.
 13. Higgs sector (Sec. 6.10): find a local network rule that settles at the *interacting* critical point without tuning (a form of self-organized criticality), rather than at the free value $\kappa_c = 1/8$. **Status.** The tested homing rule locks about $+0.006$ above $\kappa_c$, the bias does not shrink between the two sizes tested ($L = 8$ and $L = 12$), and the rule has hand-set constants.
 14. Higgs scale (Sec. 6.10): derive $\lambda(M_{\text{Pl}}) \approx 0$ and the $10^{-17}$ ratio $m_H/M_{\text{Pl}}$ from the network; whether an extra hidden server-side field (scalar or gauge) is required to generate the electroweak scale is left open. **Status.** The paper reaches $\lambda(M_{\text{Pl}}) \approx 0$ only as a Standard Model running result, the ratio is restated and not derived, and the hidden-field question is open.
 
